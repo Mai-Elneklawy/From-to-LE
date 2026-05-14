@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="Bootstrep/bootstrap.min.css">
+    <!-- CSS style -->
+    <link rel="stylesheet" href="CSS style/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-8 m-auto pt-5">
+                <h1 class="text-center  text-primary mb-4">Convert Dollar To Eyption pound</h1>
+
+                <form onsubmit="return getEgyptPound()">
+                    <!-- Dollar input -->
+                    <input type="text" id="dollarValue" name="Dollar value" class="form-control mb-4"
+                        placeholder="Enter Amount Of Dollar">
+
+                    <!-- Submit button -->
+                    <input type="submit" value="Convert" class="btn btn-primary d-block w-100">
+                </form>
+
+                <!-- Reslut -->
+                <h6 id="egyptValue"></h6>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Popper JS  -->
+    <script src="Bootstrep/popper.min.js"></script>
+    <!-- Jquery JS  -->
+    <script src="Bootstrep/jquery.slim.min.js"></script>
+    <!-- Bootstrap JS  -->
+    <script src="Bootstrep/bootstrap.min.js"></script>
+    <!-- JS file -->
+    <script src="JS/main.js"></script>
+</body>
+
+</html>
